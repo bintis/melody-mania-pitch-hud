@@ -1,0 +1,7 @@
+workshop_item.vdf
+*.swp
+*.swo
+.idea/
+.vscode/
+bin/
+obj/

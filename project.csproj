@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net481</TargetFramework>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- DEFAULT_DLL_FOLDER is a placeholder. The game replaces it at IDE-setup time,
+             or you can hand-edit it to point at the game's Managed/ folder, e.g.:
+             C:\Program Files (x86)\Steam\steamapps\common\Melody Mania\Melody Mania_Data\Managed\*.dll -->
+        <Reference Include="DEFAULT_DLL_FOLDER/*.dll" />
+        <Reference Include="*.dll" />
+        <Compile Include="*.cs"/>
+    </ItemGroup>
+</Project>

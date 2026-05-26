@@ -1,0 +1,14 @@
+name: PitchHud
+version: 1.0.0
+description: |
+  Adds an on-screen pitch helper to the singing scene:
+    • the target note name (A3, C4...) printed on every note on the staff
+    • the pitch you are actually singing, with semitone diff and cents deviation
+    • a per-note accuracy % shown on each note when it finishes
+    • optional rolling history strip of recent beats
+    • configurable colors (5 themes incl. colorblind-safe), positions, and font sizes
+    • multi-player mode shows P1/P2 labels stacked
+  Great for ear training, practice sessions, and visualising how close you are.
+website: https://steamcommunity.com/app/2394070/workshop/
+authors:
+  - mythischer@gmail.com
